@@ -63,7 +63,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xuanc1120-prog&theme=transparent&hide_border=true&area=true&color=E06338&line=F2A83B&point=E06338" alt="Activity Graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=5C3D2E&ring=FF8559&fire=FFCB5C&currStreakNum=FFF1DE&sideNums=FFF1DE&currStreakLabel=FF8559&sideLabels=D4B9A0&dates=9E826C" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=E6C39A&ring=E06338&fire=F2A83B&currStreakNum=3B241A&sideNums=3B241A&currStreakLabel=E06338&sideLabels=7A5643&dates=A6846E" />
+    <img src="https://streak-stats.demolab.com/?user=xuanc1120-prog&hide_border=true&background=00000000&stroke=E6C39A&ring=E06338&fire=F2A83B&currStreakNum=3B241A&sideNums=3B241A&currStreakLabel=E06338&sideLabels=7A5643&dates=A6846E" alt="GitHub Streak Stats" width="80%" />
+  </picture>
 </p>
 
 <br/>
