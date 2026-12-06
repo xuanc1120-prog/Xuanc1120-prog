@@ -1,90 +1,79 @@
 <div align="center">
-  <!-- Gradient Background -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,ffa6b7,ffc4d0,b5ead7&height=180&section=header" alt="Dynamic Sakura Header" width="100%"/>
-
-  <!-- Name in Dancing Script -->
-  <img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=600&size=60&color=000000&center=true&vCenter=true&width=500&duration=1&pause=999999999&repeat=false&lines=xuanc" alt="xuanc" />
-
-  <!-- Typing SVG with Sakura Pink text -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=E2849F&center=true&vCenter=true&width=600&lines=%E8%87%B4%E5%8A%9B%E4%BA%8EAGI%E7%9A%84%E5%BB%BA%E8%AE%BE%EF%BC%8C%E7%9B%B8%E4%BF%A1AGI%E6%97%B6%E4%BB%A3%E7%BB%88%E4%BC%9A%E5%88%B0%E6%9D%A5%E3%80%82;AI+Agent+%E4%B8%8E%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E8%80%85;%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+xuanc" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="xuanc — Pixel Workshop" src="./assets/hero-light.svg" width="100%" />
+  </picture>
 </div>
 
 <br/>
 
-### 🌸 关于我
-> **“当世界年轻时 / When the world was young”**
+### ★ QUEST LOG · 精选项目
 
-你好！我是 **xuanc**，一名对人工智能充满热情的大三学生。我的旅程始于 Astrbot ——它让我看到了AI女友的潜力，也让我看到了agent的创造力。这变成了我致力于掌握 AI Agent 开发、并努力去参与构建 AGI 未来的不竭动力。
-
-- **大三**，正在探索广袤的 AI 应用宇宙。
-- **方向：** AI Agents、AGI 研究，以及将天马行空的创新想法变为现实。
-
-
-<br/>
-
-### 🌿 生活与探索
-
-<table>
-<tr>
-<td width="60%" valign="top">
-  
-**💡思考**
-
-*最近在思考：* 
-如何赋予agent长期全面的泛化记忆？
-
-**🎮爱好**
-
-游戏和二次元，平常还喜欢琢磨琢磨单片机，整点小玩具。
-</td>
-<td width="40%" align="center" valign="middle">
-  
-**🎵 音乐 (QQ音乐)**
-<br/><br/>
-<a href="https://y.qq.com/">
-  <img src="https://img.shields.io/badge/🎵_QQ_Music-Listen_to_my_Vibe-12B7F5?style=for-the-badge&logo=tencent-qq&logoColor=white" alt="QQ Music Playlist" />
-</a>
-<br/>
-*(点击/click)*
-</td>
-</tr>
-</table>
-
-<br/>
-
-### 🛠️ 技术栈 
+<div align="center">
+  <a href="https://github.com/xuanc1120-prog/agent-hub-graph">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-agent-hub-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-agent-hub-light.svg" />
+      <img alt="agent-hub-graph" src="./assets/proj-agent-hub-light.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <p align="center">
-  <b>技术栈</b><br/><br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <a href="https://github.com/xuanc1120-prog/enterprise_knowledge_system">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-rag-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-rag-light.svg" />
+      <img alt="enterprise_knowledge_system" src="./assets/proj-rag-light.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://magic-portfolio-for-next-js-seven-xi-51.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-website-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proj-website-light.svg" />
+      <img alt="xuanc_website" src="./assets/proj-website-light.svg" width="49%" />
+    </picture>
+  </a>
 </p>
 
 <br/>
 
-### 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xuanc1120-prog&theme=transparent&hide_border=true&area=true&color=E2849F&line=ffa6b7&point=E2849F" alt="Activity Graph" width="100%" />
-</p>
+### ★ INVENTORY · 技术栈
 
-<br/>
-
-### 
-
-<p align="center">
-  <!-- Dynamic Snake with Sakura Colors -->
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Tech Stack" src="./assets/stack-light.svg" width="100%" />
   </picture>
+</div>
+
+<br/>
+
+### ★ ADVENTURE LOG · 活跃轨迹
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg" />
+    <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/xuanc1120-prog/xuanc1120-prog/output/github-contribution-grid-snake-sakura.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xuanc1120-prog&theme=transparent&hide_border=true&area=true&color=E06338&line=F2A83B&point=E06338" alt="Activity Graph" width="100%" />
 </p>
 
 <br/>
 
 <div align="center">
-  <i><img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f338.png" alt="Cherry Blossom" width="15" height="15" /> 保持探索，持续创造。 <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f343.png" alt="Leaf" width="15" height="15" /></i>
+  <sub>
+    ★ <i>保持探索，持续创造 · PRESS START</i> ★
+    &nbsp;·&nbsp;
+    <a href="https://magic-portfolio-for-next-js-seven-xi-51.vercel.app">个人网站</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/xuanc1120-prog?tab=repositories">全部仓库</a>
+  </sub>
 </div>
