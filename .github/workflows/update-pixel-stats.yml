@@ -1,0 +1,30 @@
+name: Update Pixel Activity Graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Generate warm pixel activity SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: xuanc1120-prog
+        run: python scripts/update_pixel_stats.py
+      - name: Commit updated activity SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-light.svg assets/activity-dark.svg
+          git diff --cached --quiet || git commit -m "chore: update pixel activity graph"
+          git push

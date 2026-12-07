@@ -38,20 +38,20 @@
     <rect x="568" y="58" width="12" height="6" fill="#E8D3B8"/>
   </g>
 
-  <text x="14" y="30" class="px-mono" font-size="11" font-weight="900" fill="#E06338" letter-spacing="0.6">[01] AI &amp; AGENT</text>
-  <text x="14" y="48" class="px-sans" font-size="11.5" fill="#8C6B58">智能体、RAG 与模型工程</text>
-  <text x="14" y="94" class="px-mono" font-size="12" font-weight="700" fill="#3B241A">Python <tspan fill="#E06338">·</tspan> PyTorch <tspan fill="#E06338">·</tspan> OpenAI</text>
-  <text x="14" y="120" class="px-mono" font-size="11.5" fill="#6E4F3D">LangChain / ChromaDB / RAG</text>
+  <text x="14" y="30" class="px-mono" font-size="12.5" font-weight="900" fill="#E06338" letter-spacing="0.6">[01] AI &amp; AGENT</text>
+  <text x="14" y="48" class="px-sans" font-size="13" fill="#8C6B58">智能体、RAG 与模型工程</text>
+  <text x="14" y="94" class="px-mono" font-size="13.5" font-weight="700" fill="#3B241A">Python <tspan fill="#E06338">·</tspan> PyTorch <tspan fill="#E06338">·</tspan> OpenAI</text>
+  <text x="14" y="120" class="px-mono" font-size="13" fill="#6E4F3D">LangChain / ChromaDB / RAG</text>
 
-  <text x="258" y="30" class="px-mono" font-size="11" font-weight="900" fill="#4D9464" letter-spacing="0.6">[02] FULL-STACK</text>
-  <text x="258" y="48" class="px-sans" font-size="11.5" fill="#667D6C">全栈 Web 与可视化界面</text>
-  <text x="258" y="94" class="px-mono" font-size="12" font-weight="700" fill="#3B241A">TypeScript <tspan fill="#4D9464">·</tspan> React <tspan fill="#4D9464">·</tspan> Next.js</text>
-  <text x="258" y="120" class="px-mono" font-size="11.5" fill="#6E4F3D">FastAPI / Tailwind / Node.js</text>
+  <text x="258" y="30" class="px-mono" font-size="12.5" font-weight="900" fill="#4D9464" letter-spacing="0.6">[02] FULL-STACK</text>
+  <text x="258" y="48" class="px-sans" font-size="13" fill="#667D6C">全栈 Web 与可视化界面</text>
+  <text x="258" y="94" class="px-mono" font-size="13.5" font-weight="700" fill="#3B241A">TypeScript <tspan fill="#4D9464">·</tspan> React <tspan fill="#4D9464">·</tspan> Next.js</text>
+  <text x="258" y="120" class="px-mono" font-size="13" fill="#6E4F3D">FastAPI / Tailwind / Node.js</text>
 
-  <text x="508" y="30" class="px-mono" font-size="11" font-weight="900" fill="#D98E24" letter-spacing="0.6">[03] INFRA &amp; MCU</text>
-  <text x="508" y="48" class="px-sans" font-size="11.5" fill="#8C7152">容器部署与单片机硬件折腾</text>
-  <text x="508" y="94" class="px-mono" font-size="12" font-weight="700" fill="#3B241A">Docker <tspan fill="#D98E24">·</tspan> Git <tspan fill="#D98E24">·</tspan> Linux</text>
-  <text x="508" y="120" class="px-mono" font-size="11.5" fill="#6E4F3D">Vercel / MCU · 嵌入式</text>
+  <text x="508" y="30" class="px-mono" font-size="12.5" font-weight="900" fill="#D98E24" letter-spacing="0.6">[03] INFRA &amp; MCU</text>
+  <text x="508" y="48" class="px-sans" font-size="13" fill="#8C7152">容器部署与单片机硬件折腾</text>
+  <text x="508" y="94" class="px-mono" font-size="13.5" font-weight="700" fill="#3B241A">Docker <tspan fill="#D98E24">·</tspan> Git <tspan fill="#D98E24">·</tspan> Linux</text>
+  <text x="508" y="120" class="px-mono" font-size="13" fill="#6E4F3D">Vercel / MCU · 嵌入式</text>
 
   <!-- REAL HIGH-DETAIL TRANSPARENT PIXEL REM (蕾姆) GUARDING THE RIGHT SIDE! -->
   <g class="rem">

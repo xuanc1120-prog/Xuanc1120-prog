@@ -70,8 +70,8 @@
     <rect x="802" y="32" width="38" height="2" fill="#87D69B"/>
   </g>
 
-  <text x="80" y="21" class="px-mono" font-size="11" font-weight="700" fill="#D4B9A0" letter-spacing="1">LV.21  XUANC'S PIXEL WORKSHOP</text>
-  <text x="708" y="21" class="px-mono" font-size="11" font-weight="700" fill="#FF8559" letter-spacing="0.8">AGI QUEST: ON</text>
+  <text x="80" y="21" class="px-mono" font-size="12.5" font-weight="700" fill="#D4B9A0" letter-spacing="1">LV.21  XUANC'S PIXEL WORKSHOP</text>
+  <text x="708" y="21" class="px-mono" font-size="12.5" font-weight="700" fill="#FF8559" letter-spacing="0.8">AGI QUEST: ON</text>
 
   <text x="20" y="106" class="px-mono" font-size="52" font-weight="900" fill="#120C0A" letter-spacing="3">XUANC</text>
   <text x="16" y="102" class="px-mono" font-size="52" font-weight="900" fill="#FF8559" letter-spacing="3">XUANC</text>
@@ -80,9 +80,9 @@
     <rect x="214" y="76" width="114" height="26" fill="#120C0A"/>
     <rect x="210" y="72" width="114" height="26" fill="#2A1E1A" stroke="#D99A6C" stroke-width="2"/>
   </g>
-  <text x="267" y="89" text-anchor="middle" class="px-mono" font-size="12" font-weight="700" fill="#FFF1DE">@Inlysanko</text>
+  <text x="267" y="89" text-anchor="middle" class="px-mono" font-size="13.5" font-weight="700" fill="#FFF1DE">@Inlysanko</text>
 
-  <text x="18" y="132" class="px-mono" font-size="12.5" font-weight="600" fill="#FFCB5C">&gt; "When the world was young" · 当世界年轻时</text>
+  <text x="18" y="132" class="px-mono" font-size="14" font-weight="600" fill="#FFCB5C">&gt; "When the world was young" · 当世界年轻时</text>
 
   <g shape-rendering="crispEdges">
     <rect x="18" y="150" width="4" height="128" fill="#FF8559"/>
@@ -90,7 +90,7 @@
     <rect x="18" y="250" width="4" height="28" fill="#87D69B"/>
   </g>
 
-  <g class="px-mono" font-size="12.5">
+  <g class="px-mono" font-size="14">
     <text x="34" y="166" fill="#9E826C">// 大三学生 · 致力于 AGI 建设，相信 AGI 时代终会到来</text>
     <text x="34" y="194"><tspan fill="#FF8559" font-weight="700">CLASS </tspan><tspan fill="#9E826C"> : </tspan><tspan fill="#FFF1DE" font-weight="600">AI Agent &amp; App Builder</tspan></text>
     <text x="34" y="220"><tspan fill="#FFCB5C" font-weight="700">ORIGIN</tspan><tspan fill="#9E826C"> : </tspan><tspan fill="#FFF1DE">Astrbot → Agent Engineering</tspan></text>
@@ -132,8 +132,8 @@
     <rect x="5" y="4" width="6" height="6" fill="#FF8559" fill-opacity="0.3"/>
     <rect x="7" y="6" width="2" height="2" fill="#87D69B" class="led"/>
   </g>
-  <text x="614" y="228" class="px-mono" font-size="10" font-weight="700" fill="#87D69B">MCU · 8-BIT SIGNAL</text>
-  <text x="822" y="228" text-anchor="end" class="px-mono" font-size="9.5" fill="#9E826C">3.3V / CHARGED</text>
+  <text x="614" y="228" class="px-mono" font-size="11.5" font-weight="700" fill="#87D69B">MCU · 8-BIT SIGNAL</text>
+  <text x="822" y="228" text-anchor="end" class="px-mono" font-size="11" fill="#9E826C">3.3V / CHARGED</text>
 
   <g clip-path="url(#pxWaveClip)" shape-rendering="crispEdges">
     <path class="sqwave" d="M614 268 H626 V246 H638 V268 H650 V254 H662 V268 H674 V246 H686 V268 H698 V254 H710 V268 H722 V246 H734 V268 H746 V254 H758 V268 H770 V246 H782 V268 H794 V254 H806 V268 H818 V246 H830 V268 H842 V254 H854 V268 H866 V246 H878 V268" stroke="#FF8559" stroke-width="2.5" fill="none"/>

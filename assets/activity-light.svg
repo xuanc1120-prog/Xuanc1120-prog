@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="218" viewBox="0 0 840 218" fill="none">
+  <defs>
+    <pattern id="actDotsL" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#EBD4B7"/>
+    </pattern>
+  </defs>
+  <style>
+    .px-mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .px-sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="0" width="840" height="218" fill="#FFF8EC"/>
+    <rect x="0" y="0" width="840" height="218" fill="url(#actDotsL)" opacity="0.65"/>
+
+    <rect x="0" y="0" width="840" height="2" fill="#E6C39A"/>
+    <rect x="0" y="0" width="140" height="4" fill="#E06338"/>
+    <rect x="546" y="0" width="120" height="4" fill="#D98E24"/>
+    <rect x="0" y="214" width="840" height="4" fill="#E6C39A"/>
+
+    <!-- Vertical Divider -->
+    <line x1="528" y1="20" x2="528" y2="196" stroke="#E6C39A" stroke-width="2" stroke-dasharray="4 4"/>
+
+    <!-- Horizontal Chart Gridlines -->
+    <line x1="22" y1="56" x2="510" y2="56" stroke="#EFE0CB" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="22" y1="110" x2="510" y2="110" stroke="#EFE0CB" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="22" y1="164" x2="510" y2="164" stroke="#E6C39A" stroke-width="2"/>
+
+    <!-- Stepped Pixel Area & Curve -->
+    <path d="M22 164 H34 V164 H46 H58 V164 H71 H83 V164 H95 H108 V164 H120 H132 V164 H144 H156 V164 H168 H180 V164 H193 H205 V164 H217 H230 V164 H242 H254 V164 H266 H278 V164 H290 H302 V164 H315 H327 V164 H339 H352 V164 H364 H376 V164 H388 H400 V164 H412 H424 V148 H437 H449 V164 H461 H474 V164 H486 H498 V70 H510 V164 H22 Z" fill="#E06338" fill-opacity="0.16"/>
+    <path d="M22 164 H34 V164 H46 H58 V164 H71 H83 V164 H95 H108 V164 H120 H132 V164 H144 H156 V164 H168 H180 V164 H193 H205 V164 H217 H230 V164 H242 H254 V164 H266 H278 V164 H290 H302 V164 H315 H327 V164 H339 H352 V164 H364 H376 V164 H388 H400 V164 H412 H424 V148 H437 H449 V164 H461 H474 V164 H486 H498 V70 H510" stroke="#E06338" stroke-width="2.5" fill="none"/>
+    <rect x="434" y="145" width="6" height="6" fill="#E06338" stroke="#FFF8EC" stroke-width="1"/><rect x="507" y="67" width="6" height="6" fill="#D98E24" stroke="#FFF8EC" stroke-width="1"/>
+  </g>
+
+  <!-- Left Header -->
+  <text x="20" y="28" class="px-mono" font-size="12.5" font-weight="900" fill="#E06338" letter-spacing="0.8">★ 21-DAY PIXEL ACTIVITY GRAPH</text>
+  <text x="510" y="28" text-anchor="end" class="px-mono" font-size="12" font-weight="700" fill="#D98E24">RECENT: 7 ACTS</text>
+  <text x="20" y="184" class="px-mono" font-size="11" fill="#A6846E">11-17</text>
+  <text x="510" y="184" text-anchor="end" class="px-mono" font-size="11" fill="#A6846E">12-07 (UTC+8)</text>
+  <text x="20" y="202" class="px-mono" font-size="11.5" fill="#7A5643">LAST ACTIVE: <tspan fill="#4D9464" font-weight="700">deep-shaft</tspan>  ·  12-07 00:16</text>
+
+  <!-- Right Header: Coding Hours -->
+  <text x="546" y="28" class="px-mono" font-size="12.5" font-weight="900" fill="#D98E24" letter-spacing="0.8">⏰ CODING RHYTHM</text>
+  <text x="546" y="48" class="px-mono" font-size="12" font-weight="700" fill="#4D9464">TYPE // NIGHT OWL</text>
+  <text x="546" y="76" class="px-mono" font-size="11.5" font-weight="700" fill="#7A5643">MORNING</text><rect x="634" y="67" width="126" height="10" fill="#EFE0CB" shape-rendering="crispEdges"/><rect x="634" y="67" width="8" height="10" fill="#D98E24" shape-rendering="crispEdges"/><text x="820" y="76" text-anchor="end" class="px-mono" font-size="11.5" font-weight="700" fill="#3B241A">0%</text><text x="546" y="104" class="px-mono" font-size="11.5" font-weight="700" fill="#7A5643">AFTERNOON</text><rect x="634" y="95" width="126" height="10" fill="#EFE0CB" shape-rendering="crispEdges"/><rect x="634" y="95" width="18" height="10" fill="#E06338" shape-rendering="crispEdges"/><text x="820" y="104" text-anchor="end" class="px-mono" font-size="11.5" font-weight="700" fill="#3B241A">14%</text><text x="546" y="132" class="px-mono" font-size="11.5" font-weight="700" fill="#7A5643">EVENING</text><rect x="634" y="123" width="126" height="10" fill="#EFE0CB" shape-rendering="crispEdges"/><rect x="634" y="123" width="8" height="10" fill="#4D9464" shape-rendering="crispEdges"/><text x="820" y="132" text-anchor="end" class="px-mono" font-size="11.5" font-weight="700" fill="#3B241A">0%</text><text x="546" y="160" class="px-mono" font-size="11.5" font-weight="700" fill="#7A5643">MIDNIGHT</text><rect x="634" y="151" width="126" height="10" fill="#EFE0CB" shape-rendering="crispEdges"/><rect x="634" y="151" width="108" height="10" fill="#E06338" shape-rendering="crispEdges"/><text x="820" y="160" text-anchor="end" class="px-mono" font-size="11.5" font-weight="700" fill="#3B241A">86%</text>
+  <text x="546" y="198" class="px-mono" font-size="11" fill="#A6846E">AUTO-SYNCED VIA GITHUB ACTIONS</text>
+</svg>

@@ -27,11 +27,11 @@
     </g>
   </g>
 
-  <text x="54" y="32" class="px-mono" font-size="10" font-weight="700" fill="#FFCB5C" letter-spacing="0.8">QUEST 02 // KNOWLEDGE RAG</text>
+  <text x="54" y="32" class="px-mono" font-size="11.5" font-weight="700" fill="#FFCB5C" letter-spacing="0.8">QUEST 02 // KNOWLEDGE RAG</text>
   <text x="54" y="54" class="px-mono" font-size="15.5" font-weight="900" fill="#FFF1DE">enterprise_knowledge_system</text>
 
-  <text x="54" y="84" class="px-sans" font-size="13" fill="#D4B9A0">基于实际证据的企业知识库 RAG 智能体，</text>
-  <text x="54" y="106" class="px-sans" font-size="13" fill="#D4B9A0">支持受控工具调用、报告诊断与轻量化运维。</text>
+  <text x="54" y="84" class="px-sans" font-size="14" fill="#D4B9A0">基于实际证据的企业知识库 RAG 智能体，</text>
+  <text x="54" y="106" class="px-sans" font-size="14" fill="#D4B9A0">支持受控工具调用、报告诊断与轻量化运维。</text>
 
   <g shape-rendering="crispEdges">
     <rect x="56" y="128" width="58" height="22" fill="#120C0A"/>
@@ -46,8 +46,8 @@
     <rect x="280" y="128" width="52" height="22" fill="#120C0A"/>
     <rect x="278" y="126" width="52" height="22" fill="#1E2920" stroke="#87D69B" stroke-width="1.5"/>
   </g>
-  <text x="83" y="141" text-anchor="middle" class="px-mono" font-size="10" font-weight="700" fill="#FFA07A">Python</text>
-  <text x="153" y="141" text-anchor="middle" class="px-mono" font-size="10" font-weight="700" fill="#E3C7AD">FastAPI</text>
-  <text x="232" y="141" text-anchor="middle" class="px-mono" font-size="10" font-weight="700" fill="#E3C7AD">ChromaDB</text>
-  <text x="304" y="141" text-anchor="middle" class="px-mono" font-size="10" font-weight="700" fill="#9EE6B0">React</text>
+  <text x="83" y="141" text-anchor="middle" class="px-mono" font-size="11.5" font-weight="700" fill="#FFA07A">Python</text>
+  <text x="153" y="141" text-anchor="middle" class="px-mono" font-size="11.5" font-weight="700" fill="#E3C7AD">FastAPI</text>
+  <text x="232" y="141" text-anchor="middle" class="px-mono" font-size="11.5" font-weight="700" fill="#E3C7AD">ChromaDB</text>
+  <text x="304" y="141" text-anchor="middle" class="px-mono" font-size="11.5" font-weight="700" fill="#9EE6B0">React</text>
 </svg>

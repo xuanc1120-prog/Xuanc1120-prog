@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" fill="none">
+  <defs>
+    <pattern id="gbDotsD" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="2" height="2" fill="#3A2922"/>
+    </pattern>
+  </defs>
+  <style>
+    .px-mono { font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace; }
+    .px-sans { font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+  </style>
+
+  <g shape-rendering="crispEdges">
+    <rect x="0" y="0" width="840" height="148" fill="#1E1613"/>
+    <rect x="0" y="0" width="840" height="148" fill="url(#gbDotsD)" opacity="0.65"/>
+
+    <rect x="0" y="0" width="840" height="2" fill="#5C3D2E"/>
+    <rect x="0" y="0" width="130" height="4" fill="#FFCB5C"/>
+    <rect x="0" y="144" width="840" height="4" fill="#5C3D2E"/>
+
+    <!-- Pixel CTA Button on Top-Right -->
+    <rect x="650" y="14" width="174" height="24" fill="#120C0A"/>
+    <rect x="646" y="10" width="174" height="24" fill="#331F1A" stroke="#D99A6C" stroke-width="1.5"/>
+  </g>
+
+  <text x="18" y="27" class="px-mono" font-size="12.5" font-weight="900" fill="#FFCB5C" letter-spacing="0.8">📌 TAVERN GUESTBOOK // 冒险者像素留言板</text>
+  <text x="733" y="26" text-anchor="middle" class="px-mono" font-size="12" font-weight="900" fill="#FF8559">+ 贴一张像素便签 ↗</text>
+
+  
+    <g shape-rendering="crispEdges">
+      <rect x="22" y="56" width="394" height="72" fill="#120C0A"/>
+      <rect x="18" y="52" width="394" height="72" fill="#2A1E1A" stroke="#D99A6C" stroke-width="1.5"/>
+      <!-- Pixel Push-Pin -->
+      <rect x="28" y="49" width="8" height="8" fill="#FF8559" stroke="#D99A6C" stroke-width="1"/>
+    </g>
+    <text x="44" y="70" class="px-mono" font-size="12" font-weight="900" fill="#FF8559">@xuanc1120-prog</text>
+    <text x="398" y="70" text-anchor="end" class="px-mono" font-size="11" fill="#9E826C">2026-12-07</text>
+    <text x="34" y="92" class="px-sans" font-size="13.5" fill="#FFF1DE">欢迎来到我的像素工坊！点击右上角来贴下你的第一张</text>
+    <text x="34" y="110" class="px-sans" font-size="13.5" fill="#D4B9A0">像素便签吧 ★</text>
+    <g shape-rendering="crispEdges">
+      <rect x="430" y="56" width="394" height="72" fill="#120C0A"/>
+      <rect x="426" y="52" width="394" height="72" fill="#302418" stroke="#D99A6C" stroke-width="1.5"/>
+      <!-- Pixel Push-Pin -->
+      <rect x="436" y="49" width="8" height="8" fill="#FFCB5C" stroke="#D99A6C" stroke-width="1"/>
+    </g>
+    <text x="452" y="70" class="px-mono" font-size="12" font-weight="900" fill="#FFCB5C">@xuanc1120-prog</text>
+    <text x="806" y="70" text-anchor="end" class="px-mono" font-size="11" fill="#9E826C">2026-12-07</text>
+    <text x="442" y="92" class="px-sans" font-size="13.5" fill="#FFF1DE">最近在研究 Agent 编排与长期泛化记忆，欢迎</text>
+    <text x="442" y="110" class="px-sans" font-size="13.5" fill="#D4B9A0">同好交流想法～</text>
+</svg>
